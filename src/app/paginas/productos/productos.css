@@ -1,0 +1,13 @@
+.cuerpoCarta{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    background-color: rgb(147, 130, 163);
+   
+}
+
+.imagen{
+    width: 250px;
+    height: 200px;
+}
+

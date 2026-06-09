@@ -18,7 +18,7 @@ export const routes: Routes = [
     {path: 'favoritos', component:Favoritos},
     {path: 'ofertas', component:Ofertas},
     {path: 'contacto', component:Contacto},
-    {path: 'producto', component:Productos},
+    {path: 'productos', component:Productos},
     {path: 'registro', component:Registro},
 
    { path: '**', redirectTo:'Inicio'},

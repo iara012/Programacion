@@ -1,0 +1,25 @@
+.principal{
+    display: flex;
+    justify-content: center;
+}
+.contenido2{
+    position: relative;
+    z-index: 2;
+
+    background: rgba(255,255,255,0.7);
+     width: 500px;
+    padding: 100px;
+
+    margin: auto;
+    top: 100px;
+    border-radius: 10px;
+}
+
+.contTitulo {
+    text-align: center;
+}
+
+.letras{
+    width: 500px;
+    
+}
